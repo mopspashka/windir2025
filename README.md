@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" alt="Windir Legacy banner">
-</picture>
+<img src="assets/banner.jpg" alt="Windir Legacy" width="851" />
 
 # windir2025 — Windir Legacy
 
@@ -15,6 +11,12 @@
 ---
 <a id="en"></a>
 A server-rendered encyclopedic web archive dedicated to the Norwegian black/folk metal band **Windir** and the Sognametal movement. Built on Express and EJS with MongoDB backing user accounts, persistent sessions, and band member profiles.
+
+<div align="center">
+  <img src="assets/valfar.jpg" alt="Terje 'Valfar' Bakken — founder and lead vocalist of Windir" width="240" />
+  <br />
+  <sub><em>Terje "Valfar" Bakken — founder &amp; lead vocalist of Windir</em></sub>
+</div>
 
 <!-- TODO: добавить скриншоты главной страницы, дискографии, галереи и карточки участника -->
 
@@ -62,6 +64,12 @@ Requires **Node.js** (`npm`) and a running **MongoDB** service on `127.0.0.1:270
 ---
 <a id="ru"></a>
 Веб-архив и энциклопедия, посвящённая норвежской блэк/фолк-метал группе **Windir** и жанру Согнаметал («Windir Legacy»). Серверная часть построена на Express и EJS с хранением пользователей, сессий и профилей участников в MongoDB.
+
+<div align="center">
+  <img src="assets/valfar.jpg" alt="Терье «Вальфар» Баккен — основатель и главный вокалист Windir" width="240" />
+  <br />
+  <sub><em>Терье «Вальфар» Баккен — основатель и главный вокалист Windir</em></sub>
+</div>
 
 <!-- TODO: добавить скриншоты главной страницы, дискографии, галереи и карточки участника -->
 
