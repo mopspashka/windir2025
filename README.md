@@ -18,7 +18,17 @@ A server-rendered encyclopedic web archive dedicated to the Norwegian black/folk
   <sub><em>Terje "Valfar" Bakken — founder &amp; lead vocalist of Windir</em></sub>
 </div>
 
-<!-- TODO: добавить скриншоты главной страницы, дискографии, галереи и карточки участника -->
+### Screenshots
+
+![Windir Legacy home hero](assets/screenshots/home-hero.jpg)
+
+| Chronicles section | Biography |
+| :---: | :---: |
+| ![Windir Legacy chronicles](assets/screenshots/home-chronicles.jpg) | ![Windir Legacy biography](assets/screenshots/biography.jpg) |
+
+| Discography | Photo Gallery |
+| :---: | :---: |
+| ![Windir Legacy discography](assets/screenshots/discography.jpg) | ![Windir Legacy gallery](assets/screenshots/gallery.jpg) |
 
 ### Routes & Functionality
 
@@ -71,7 +81,17 @@ Requires **Node.js** (`npm`) and a running **MongoDB** service on `127.0.0.1:270
   <sub><em>Терье «Вальфар» Баккен — основатель и главный вокалист Windir</em></sub>
 </div>
 
-<!-- TODO: добавить скриншоты главной страницы, дискографии, галереи и карточки участника -->
+### Скриншоты
+
+![Windir Legacy главная страница](assets/screenshots/home-hero.jpg)
+
+| Хроники Согна | Биография |
+| :---: | :---: |
+| ![Windir Legacy хроники](assets/screenshots/home-chronicles.jpg) | ![Windir Legacy биография](assets/screenshots/biography.jpg) |
+
+| Дискография | Фотоальбом / Галерея |
+| :---: | :---: |
+| ![Windir Legacy дискография](assets/screenshots/discography.jpg) | ![Windir Legacy галерея](assets/screenshots/gallery.jpg) |
 
 ### Маршруты и возможности
 
