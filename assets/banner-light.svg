@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="204" viewBox="0 0 960 204" role="img" aria-label="Windir Legacy — Sognametal Archive Website">
+  <defs>
+    <linearGradient id="wnBgLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#ECE9E2"/>
+    </linearGradient>
+    <linearGradient id="wnPeakLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D6D3CD" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#E7E5E4" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="202" rx="10" fill="url(#wnBgLight)" stroke="#D6D3D1" stroke-width="1"/>
+
+  <!-- Nordic Fjord Silhouette Horizon -->
+  <path d="M 2 184 L 78 134 L 146 164 L 228 112 L 314 158 L 392 126 L 480 156 L 568 122 L 648 160 L 734 114 L 818 162 L 888 136 L 958 184 V 202 H 2 Z" fill="url(#wnPeakLight)"/>
+  <path d="M 2 184 L 78 134 L 146 164 L 228 112 L 314 158 L 392 126 L 480 156 L 568 122 L 648 160 L 734 114 L 818 162 L 888 136 L 958 184" fill="none" stroke="#A8A29E" stroke-opacity="0.65" stroke-width="1.2"/>
+
+  <!-- Crimson Ornamental Rules -->
+  <line x1="220" y1="30" x2="740" y2="30" stroke="#8F0007" stroke-width="1.6"/>
+  <polygon points="480,24 486,30 480,36 474,30" fill="#8F0007"/>
+
+  <!-- Centered Editorial Title -->
+  <text x="480" y="60" text-anchor="middle" fill="#8F0007" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="3.2">SOGNAMETAL ARCHIVE · 1994 – 2004</text>
+  <text x="480" y="106" text-anchor="middle" fill="#18181B" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" letter-spacing="4">WINDIR LEGACY</text>
+  <text x="480" y="136" text-anchor="middle" fill="#3F3F46" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5">Biography, full discography, photo gallery &amp; MongoDB member chronicles</text>
+
+  <!-- Bottom Rule & Stack Line -->
+  <line x1="260" y1="156" x2="700" y2="156" stroke="#D6D3D1" stroke-width="1"/>
+  <text x="480" y="180" text-anchor="middle" fill="#57534E" font-family="ui-monospace, Consolas, monospace" font-size="11.5" letter-spacing="1.4">NODE.JS · EXPRESS · EJS · MONGODB · CONNECT-MONGO</text>
+</svg>

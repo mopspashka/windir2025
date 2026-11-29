@@ -1,5 +1,5 @@
 const mongoose = require('mongoose');
-mongoose.connect('mongodb://127.0.0.1:27017/testMongoose2024');
+mongoose.connect('mongodb://127.0.0.1:27017/windirMongoose2025');
 
 const WindirMember = require('./models/windir-member.js').WindirMember;
 
